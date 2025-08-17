@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Which AP Class Should You Take?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Creator Credits -->
+        <div class="credits">
+            Created by <a href="https://www.linkedin.com/in/rhythm-dahal-6b667527b/" target="_blank">Rhythm Dahal</a> & <a href="https://www.linkedin.com/in/jay-dhruv-977603317/" target="_blank">Jay Dhruv</a> - View our LinkedIn here!
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Welcome Screen -->
+        <div class="screen active" id="welcomeScreen">
+            <div class="welcome-content">
+                <h1 class="title">🎓 Which AP Class Should You Take?</h1>
+                <p class="subtitle">Discover the perfect Advanced Placement course for your interests and goals!</p>
+                
+                <!-- AP Classes List -->
+                <div class="ap-classes-section">
+                    <h3>Available AP Classes:</h3>
+                    <div class="ap-classes-grid" id="apClassesGrid">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+                
+                <button class="start-btn" id="startBtn">Start Quiz</button>
+                <button class="personality-btn" id="personalityBtn">What Your Favorite AP Says About You</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen" id="quizScreen">
+            <div class="quiz-content">
+                <h2 class="question-title" id="questionTitle"></h2>
+                <div class="question-counter">
+                    <span id="currentQuestion">1</span> of <span id="totalQuestions">10</span>
+                </div>
+                <div class="options-container" id="optionsContainer">
+                    <!-- Options will be dynamically generated -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Personality Screen -->
+        <div class="screen" id="personalityScreen">
+            <div class="personality-content">
+                <h2 class="personality-title">What Your Favorite AP Class Says About You</h2>
+                <div class="ap-selector">
+                    <select id="apClassSelect">
+                        <option value="">Select your favorite AP class...</option>
+                    </select>
+                </div>
+                <div class="personality-result" id="personalityResult" style="display: none;">
+                    <div class="personality-icon" id="personalityIcon"></div>
+                    <h3 id="personalityClassTitle"></h3>
+                    <p id="personalityDescription"></p>
+                </div>
+                <button class="back-btn" id="backFromPersonalityBtn">Back to Quiz</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="screen" id="resultsScreen">
+            <div class="results-content">
+                <div class="result-icon" id="resultIcon">🎯</div>
+                <h2 class="result-title" id="resultTitle"></h2>
+                <p class="result-description" id="resultDescription"></p>
+                <div class="result-details" id="resultDetails"></div>
+                <button class="try-again-btn" id="tryAgainBtn">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
